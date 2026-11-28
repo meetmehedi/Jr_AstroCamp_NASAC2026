@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Jr_AstroCamp/',
+  base: '/Jr_AstroCamp_NASAC2026/',
   plugins: [react()],
   server: {
     watch: {
